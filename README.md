@@ -8,7 +8,7 @@ A lightweight KernelSU / Magisk module designed to unlock hidden features, syste
   - `updater-script`: Standard `#MAGISK` marker indicating a Magisk/KernelSU flashable ZIP.
   - `update-binary`: Standard Android installer binary/script that executes the module installation.
 - **`module.prop`**
-  Defines the module's identity and metadata (`id=Transsos15Ultra`, `name=Transsos 15 Ultra`, `version=FinalV2`, `versionCode=2`, `author=rasel`, and `description=Unlocks hidden features and system animations on HiOS 15.1 for a smoother and more complete user experience.`) displayed in KernelSU Manager or Magisk Manager.
+  Defines the module's identity and metadata (`id=HiOS15.1TweakUnlocker`, `name=HiOS 15.1 Tweak Unlocker`, `version=v1.0`, `versionCode=2`, `author=@ArmicZeroGTRS`, and `description=Unlocks hidden features and system animations on HiOS 15.1 for a smoother and more complete user experience.`) displayed in KernelSU Manager or Magisk Manager.
 - **`install.sh`**
   Controls the installation flow: enables `PROPFILE=true`, `POSTFSDATA=true`, and `LATESTARTSERVICE=true` (`SKIPMOUNT=false`), prints the module banner (`print_modname`), extracts `system/*` if present (`on_install`), and sets recursive permissions (`0755` / `0644`).
 - **`post-fs-data.sh`**
