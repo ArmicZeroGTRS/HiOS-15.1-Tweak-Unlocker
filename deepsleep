@@ -1,0 +1,12 @@
+#!/system/bin/sh
+BASE_DIR="${0%/*}"
+
+while true; do
+  display_off=$(dumpsys window | grep "mScreenOn" | grep "false")
+  if [ -n "$display_off" ]; then
+    echo "disk" > /sys/power/state
+    echo "temporary" > /sys/power/wake_lock
+    echo "100" > /sys/power/pm_freeze_timeout
+    echo "0" > /sys/power/wakeup_count
+  fi
+done > /dev/null 2>&1
