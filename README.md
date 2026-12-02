@@ -1,4 +1,4 @@
-# HiOS 15.1 Tweak Unlocker
+﻿# HiOS 15.1 Tweak Unlocker
 
 A lightweight KernelSU / Magisk module designed to unlock hidden features, system animations, and performance tweaks on **HiOS 15.1** without bundling heavy APK bloat or full `/system` overlays.
 
@@ -34,9 +34,6 @@ A lightweight KernelSU / Magisk module designed to unlock hidden features, syste
 | Property | Value | Purpose |
 | :--- | :--- | :--- |
 | `debug.graphics.game_default_frame_rate.disabled` | `true` | Disables the default 60Hz frame rate cap in games |
-| `ro.build.display.id` | `15.2.1 Ultra` | System display version identifier |
-| `ro.tranos.version` | `15.2.1 Ultra` | Transsion OS version |
-| `ro.tranos.build.version` | `15.2.1 Ultra` | Transsion OS build version |
 | `ro.tranos_hidenavigationbar_support` | `1` | Enables hide navigation bar option |
 | `ro.os_hide_gesture_navigation_bar_support` | `1` | Enables hide gesture bar option |
 | `ro.tran_ultrasound_elliptic_support` | `1` | Enables ultrasonic / fingerprint sensor support |
@@ -123,7 +120,6 @@ A lightweight KernelSU / Magisk module designed to unlock hidden features, syste
 | `ro.gallery.eraser.v2.support` | `1` | AI Eraser v2 in Gallery |
 | `ro.gallery.shadow.enhance.support` | `1` | AI shadow enhancement |
 | `ro.gallery.group.enhance.support` | `1` | AI group photo enhancement |
-| `ro.imgaieng.photoenhance.platform` | `G99` | AI photo enhance platform profile (Helio G99) |
 | `tr_gallery.live.support` | `1` | Live Photo support in Gallery |
 
 ### 7. Battery Hub
