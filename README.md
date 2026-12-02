@@ -20,7 +20,7 @@ A lightweight KernelSU / Magisk module designed to unlock hidden features, syste
 - **`deepsleep`**
   A background power-management script that continuously checks screen state (`dumpsys window | grep "mScreenOn" | grep "false"`). When the screen is off, it writes to `/sys/power/state` (`disk`), `/sys/power/wake_lock` (`temporary`), `/sys/power/pm_freeze_timeout` (`100`), and `/sys/power/wakeup_count` (`0`) to push the device into deep sleep.
 - **`common/`**
-  - **`common/system.prop`**: Core property overrides (`key=value`, 136 properties) that unlock hidden HiOS 15.1 features (detailed in the tables below).
+  - **`common/system.prop`**: Core property overrides (`key=value`, 132 properties) that unlock hidden HiOS 15.1 features (detailed in the tables below).
   - **`common/post-fs-data.sh`**: Runs `fstrim -v` on key partitions (`/cache`, `/system`, `/vendor`, `/data`, `/preload`, `/product`, `/metadata`, `/odm`, `/data/dalvik-cache`) during early boot to maintain storage performance.
   - **`common/service.sh`**: Minimal `late_start` service script placeholder (`MODDIR=${0%/*}`).
 - **`LICENSE`**
@@ -30,7 +30,7 @@ A lightweight KernelSU / Magisk module designed to unlock hidden features, syste
 
 ## `common/system.prop` Property Reference
 
-### 1. Display, ROM Identity & Navigation
+### 1. Display & Navigation
 | Property | Value | Purpose |
 | :--- | :--- | :--- |
 | `debug.graphics.game_default_frame_rate.disabled` | `true` | Disables the default 60Hz frame rate cap in games |
